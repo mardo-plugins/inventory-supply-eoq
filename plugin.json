@@ -1,0 +1,18 @@
+{
+  "api": 1,
+  "id": "mardo.inventory-supply-eoq",
+  "name": "Inventory & Supply Planning",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "description": "Optimize production and purchase lots, plan buffers and replenishment, classify SKUs, diagnose line losses, and explode time-phased bills of materials.",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": ["*.md", "*.markdown"],
+  "permissions": ["clipboard"],
+  "commands": [
+    {"id": "supply.preview", "title": "Supply · Preview planning chart"},
+    {"id": "supply.report", "title": "Supply · Copy Markdown plan"},
+    {"id": "supply.svg", "title": "Supply · Copy SVG chart"},
+    {"id": "supply.example", "title": "Supply · Copy example block"}
+  ]
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="548" viewBox="0 0 900 548">
+<title>Inventory cycle</title><desc>Peak 1489.52 units   ·   Trough 89.52   ·   Lead time 6 days. Orange marks the reorder point. The model assumes constant mean demand and instantaneous receipts.</desc>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<rect x="0" y="0" width="900" height="548" rx="12" fill="#FCFDFD"/>
+<rect x="36" y="26" width="22" height="5" rx="2" fill="#00786F"/><text x="68" y="33" font-size="12" fill="#00786F" font-weight="700" text-anchor="start">SUPPLY    /    REPLENISHMENT</text>
+<text x="36" y="72" font-size="30" fill="#142D41" font-weight="700" text-anchor="start">Inventory cycle</text><text x="36" y="99" font-size="15" fill="#496374" font-weight="500" text-anchor="start">Peak 1489.52 units   ·   Trough 89.52   ·   Lead time 6 days</text>
+<rect x="36" y="126" width="198" height="69" rx="6" fill="#EDF4F5"/>
+<text x="50" y="149" font-size="12" fill="#496374" font-weight="500" text-anchor="start">ORDER QUANTITY</text>
+<text x="50" y="180" font-size="22" fill="#142D41" font-weight="700" text-anchor="start">1400</text>
+<rect x="246" y="126" width="198" height="69" rx="6" fill="#EDF4F5"/>
+<text x="260" y="149" font-size="12" fill="#496374" font-weight="500" text-anchor="start">SAFETY STOCK</text>
+<text x="260" y="180" font-size="22" fill="#142D41" font-weight="700" text-anchor="start">89.52</text>
+<rect x="456" y="126" width="198" height="69" rx="6" fill="#EDF4F5"/>
+<text x="470" y="149" font-size="12" fill="#496374" font-weight="500" text-anchor="start">REORDER POINT</text>
+<text x="470" y="180" font-size="22" fill="#142D41" font-weight="700" text-anchor="start">329.52</text>
+<rect x="666" y="126" width="198" height="69" rx="6" fill="#EDF4F5"/>
+<text x="680" y="149" font-size="12" fill="#496374" font-weight="500" text-anchor="start">CYCLE DAYS</text>
+<text x="680" y="180" font-size="22" fill="#142D41" font-weight="700" text-anchor="start">35</text>
+<text x="82" y="219" font-size="11" fill="#496374" font-weight="500" text-anchor="start">ON HAND  /  UNITS</text>
+<path d="M82 234H832 M82 435H832" fill="none" stroke="#E5EEF1" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="82" y="464" font-size="13" fill="#496374" font-weight="500" text-anchor="start">Receipt 1</text>
+<text x="332" y="464" font-size="13" fill="#496374" font-weight="500" text-anchor="middle">Receipt 2</text>
+<text x="582" y="464" font-size="13" fill="#496374" font-weight="500" text-anchor="middle">Receipt 3</text>
+<text x="832" y="464" font-size="13" fill="#496374" font-weight="500" text-anchor="end">Receipt 4</text>
+<path d="M82 400.54H832" fill="none" stroke="#B24B25" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M82 234L332 435V234" fill="none" stroke="#00786F" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="289.14" cy="400.54" r="5" fill="#B24B25" stroke="#FCFDFD" stroke-width="2"/>
+<path d="M332 234L582 435V234" fill="none" stroke="#00786F" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="539.14" cy="400.54" r="5" fill="#B24B25" stroke="#FCFDFD" stroke-width="2"/>
+<path d="M582 234L832 435V234" fill="none" stroke="#00786F" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="789.14" cy="400.54" r="5" fill="#B24B25" stroke="#FCFDFD" stroke-width="2"/>
+<rect x="36" y="496" width="828" height="1" rx="0" fill="#E5EEF1"/><text x="36" y="525" font-size="13" fill="#496374" font-weight="500" text-anchor="start">Orange marks the reorder point. The model assumes constant mean demand and instantaneous receipts.</text>
+</g></svg>

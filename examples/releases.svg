@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="900" height="365" viewBox="0 0 900 365">
+<title>Release schedule</title><desc>3 parts   ·   4 orders   ·   0 before period zero. First 14 releases. Dots mark starts and bars extend to due dates. Orange orders need expediting.</desc>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<rect x="0" y="0" width="900" height="365" rx="12" fill="#FCFDFD"/>
+<rect x="36" y="26" width="22" height="5" rx="2" fill="#00786F"/><text x="68" y="33" font-size="12" fill="#00786F" font-weight="700" text-anchor="start">SUPPLY    /    MRP</text>
+<text x="36" y="72" font-size="30" fill="#142D41" font-weight="700" text-anchor="start">Release schedule</text><text x="36" y="99" font-size="15" fill="#496374" font-weight="500" text-anchor="start">3 parts   ·   4 orders   ·   0 before period zero</text>
+<text x="36" y="134" font-size="12" fill="#496374" font-weight="500" text-anchor="start">PART</text>
+<text x="241" y="134" font-size="12" fill="#496374" font-weight="500" text-anchor="start">PERIOD 0</text>
+<text x="728" y="134" font-size="12" fill="#496374" font-weight="500" text-anchor="end">PERIOD 6</text>
+<text x="864" y="134" font-size="12" fill="#496374" font-weight="500" text-anchor="end">QUANTITY</text>
+<rect x="241" y="146" width="1" height="147" rx="0" fill="#A1B9C2"/>
+<text x="36" y="169" font-size="14" fill="#142D41" font-weight="600" text-anchor="start">Bolt</text>
+<rect x="241" y="163" width="487" height="2" rx="0" fill="#E5EEF1"/>
+<rect x="403.33" y="160" width="81.17" height="8" rx="4" fill="#00786F"/>
+<circle cx="403.33" cy="164" r="5" fill="#00786F" stroke="#FCFDFD" stroke-width="2"/>
+<text x="864" y="169" font-size="14" fill="#142D41" font-weight="500" text-anchor="end">42</text>
+<text x="36" y="203" font-size="14" fill="#142D41" font-weight="600" text-anchor="start">Frame</text>
+<rect x="241" y="197" width="487" height="2" rx="0" fill="#E5EEF1"/>
+<rect x="484.5" y="194" width="162.33" height="8" rx="4" fill="#00786F"/>
+<circle cx="484.5" cy="198" r="5" fill="#00786F" stroke="#FCFDFD" stroke-width="2"/>
+<text x="864" y="203" font-size="14" fill="#142D41" font-weight="500" text-anchor="end">20</text>
+<text x="36" y="237" font-size="14" fill="#142D41" font-weight="600" text-anchor="start">Bolt</text>
+<rect x="241" y="231" width="487" height="2" rx="0" fill="#E5EEF1"/>
+<rect x="565.67" y="228" width="81.17" height="8" rx="4" fill="#00786F"/>
+<circle cx="565.67" cy="232" r="5" fill="#00786F" stroke="#FCFDFD" stroke-width="2"/>
+<text x="864" y="237" font-size="14" fill="#142D41" font-weight="500" text-anchor="end">44</text>
+<text x="36" y="271" font-size="14" fill="#142D41" font-weight="600" text-anchor="start">Kit</text>
+<rect x="241" y="265" width="487" height="2" rx="0" fill="#E5EEF1"/>
+<rect x="646.83" y="262" width="81.17" height="8" rx="4" fill="#00786F"/>
+<circle cx="646.83" cy="266" r="5" fill="#00786F" stroke="#FCFDFD" stroke-width="2"/>
+<text x="864" y="271" font-size="14" fill="#142D41" font-weight="500" text-anchor="end">11</text>
+<rect x="36" y="313" width="828" height="1" rx="0" fill="#E5EEF1"/><text x="36" y="342" font-size="13" fill="#496374" font-weight="500" text-anchor="start">First 14 releases. Dots mark starts and bars extend to due dates. Orange orders need expediting.</text>
+</g></svg>
